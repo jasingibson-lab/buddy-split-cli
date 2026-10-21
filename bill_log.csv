@@ -1,0 +1,181 @@
+date,business,friend_name,amount_owed,status,bill_id
+2025-10-05,House Rental - Watkins Glen,Mike,125.00,open,FLX_HOUSE_01
+2025-10-05,House Rental - Watkins Glen,Jay,125.00,open,FLX_HOUSE_01
+2025-10-05,House Rental - Watkins Glen,Carolyn,125.00,open,FLX_HOUSE_01
+2025-10-05,House Rental - Watkins Glen,Sherry,125.00,open,FLX_HOUSE_01
+2025-10-05,Enterprise Rent-A-Car,Carolyn,150.00,open,FLX_CAR_01
+2025-10-05,Enterprise Rent-A-Car,Jay,150.00,open,FLX_CAR_01
+2025-10-05,Enterprise Rent-A-Car,Sherry,150.00,open,FLX_CAR_01
+2025-10-05,Enterprise Rent-A-Car,Mike,150.00,open,FLX_CAR_01
+2025-10-05,Club 86 Bagels,Mike,12.00,open,FLX_MEAL_01
+2025-10-05,Club 86 Bagels,Jay,12.00,open,FLX_MEAL_01
+2025-10-05,Club 86 Bagels,Carolyn,12.00,open,FLX_MEAL_01
+2025-10-05,Club 86 Bagels,Sherry,12.00,open,FLX_MEAL_01
+2025-10-05,Ports Cafe,Sherry,22.00,open,FLX_MEAL_02
+2025-10-05,Ports Cafe,Jay,22.00,open,FLX_MEAL_02
+2025-10-05,Ports Cafe,Carolyn,22.00,open,FLX_MEAL_02
+2025-10-05,Ports Cafe,Mike,22.00,open,FLX_MEAL_02
+2025-10-05,Veraisons Restaurant,Jay,55.00,open,FLX_MEAL_03
+2025-10-05,Veraisons Restaurant,Carolyn,55.00,open,FLX_MEAL_03
+2025-10-05,Veraisons Restaurant,Sherry,55.00,open,FLX_MEAL_03
+2025-10-05,Veraisons Restaurant,Mike,55.00,open,FLX_MEAL_03
+2025-10-05,Watkins Glen State Park Gorge Hike,Carolyn,10.00,open,FLX_ACT_01
+2025-10-05,Watkins Glen State Park Gorge Hike,Jay,10.00,open,FLX_ACT_01
+2025-10-05,Watkins Glen State Park Gorge Hike,Sherry,10.00,open,FLX_ACT_01
+2025-10-05,Watkins Glen State Park Gorge Hike,Mike,10.00,open,FLX_ACT_01
+
+2025-10-06,House Rental - Watkins Glen,Jay,125.00,open,FLX_HOUSE_02
+2025-10-06,House Rental - Watkins Glen,Carolyn,125.00,open,FLX_HOUSE_02
+2025-10-06,House Rental - Watkins Glen,Sherry,125.00,open,FLX_HOUSE_02
+2025-10-06,House Rental - Watkins Glen,Mike,125.00,open,FLX_HOUSE_02
+2025-10-06,Jerlando's Ristorante,Jay,15.00,open,FLX_MEAL_04
+2025-10-06,Jerlando's Ristorante,Carolyn,15.00,open,FLX_MEAL_04
+2025-10-06,Jerlando's Ristorante,Sherry,15.00,open,FLX_MEAL_04
+2025-10-06,Jerlando's Ristorante,Mike,15.00,open,FLX_MEAL_04
+2025-10-06,Halsey's Restaurant,Mike,18.00,open,FLX_MEAL_05
+2025-10-06,Halsey's Restaurant,Jay,18.00,open,FLX_MEAL_05
+2025-10-06,Halsey's Restaurant,Carolyn,18.00,open,FLX_MEAL_05
+2025-10-06,Halsey's Restaurant,Sherry,18.00,open,FLX_MEAL_05
+2025-10-06,Seneca Harbor Station,Carolyn,45.00,open,FLX_MEAL_06
+2025-10-06,Seneca Harbor Station,Jay,45.00,open,FLX_MEAL_06
+2025-10-06,Seneca Harbor Station,Sherry,45.00,open,FLX_MEAL_06
+2025-10-06,Seneca Harbor Station,Mike,45.00,open,FLX_MEAL_06
+2025-10-06,Seneca Lake Wine Trail,Sherry,30.00,open,FLX_ACT_02
+2025-10-06,Seneca Lake Wine Trail,Jay,30.00,open,FLX_ACT_02
+2025-10-06,Seneca Lake Wine Trail,Carolyn,30.00,open,FLX_ACT_02
+2025-10-06,Seneca Lake Wine Trail,Mike,30.00,open,FLX_ACT_02
+
+2025-10-07,House Rental - Watkins Glen,Sherry,125.00,open,FLX_HOUSE_03
+2025-10-07,House Rental - Watkins Glen,Jay,125.00,open,FLX_HOUSE_03
+2025-10-07,House Rental - Watkins Glen,Carolyn,125.00,open,FLX_HOUSE_03
+2025-10-07,House Rental - Watkins Glen,Mike,125.00,open,FLX_HOUSE_03
+2025-10-07,Trails End,Mike,14.00,open,FLX_MEAL_07
+2025-10-07,Trails End,Jay,14.00,open,FLX_MEAL_07
+2025-10-07,Trails End,Carolyn,14.00,open,FLX_MEAL_07
+2025-10-07,Trails End,Sherry,14.00,open,FLX_MEAL_07
+2025-10-07,Waterstreet Cafe,Carolyn,20.00,open,FLX_MEAL_08
+2025-10-07,Waterstreet Cafe,Jay,20.00,open,FLX_MEAL_08
+2025-10-07,Waterstreet Cafe,Sherry,20.00,open,FLX_MEAL_08
+2025-10-07,Waterstreet Cafe,Mike,20.00,open,FLX_MEAL_08
+2025-10-07,The Rusty Pig,Jay,48.00,open,FLX_MEAL_09
+2025-10-07,The Rusty Pig,Carolyn,48.00,open,FLX_MEAL_09
+2025-10-07,The Rusty Pig,Sherry,48.00,open,FLX_MEAL_09
+2025-10-07,The Rusty Pig,Mike,48.00,open,FLX_MEAL_09
+2025-10-07,Ithaca Farmers Market,Sherry,15.00,open,FLX_ACT_03
+2025-10-07,Ithaca Farmers Market,Jay,15.00,open,FLX_ACT_03
+2025-10-07,Ithaca Farmers Market,Carolyn,15.00,open,FLX_ACT_03
+2025-10-07,Ithaca Farmers Market,Mike,15.00,open,FLX_ACT_03
+
+2025-10-08,House Rental - Watkins Glen,JP,83.35,open,FLX_HOUSE_04
+2025-10-08,House Rental - Watkins Glen,Pam,83.33,open,FLX_HOUSE_04
+2025-10-08,House Rental - Watkins Glen,Jay,83.33,open,FLX_HOUSE_04
+2025-10-08,House Rental - Watkins Glen,Carolyn,83.33,open,FLX_HOUSE_04
+2025-10-08,House Rental - Watkins Glen,Sherry,83.33,open,FLX_HOUSE_04
+2025-10-08,House Rental - Watkins Glen,Mike,83.33,open,FLX_HOUSE_04
+2025-10-08,Club 86 Bagels,Carolyn,12.00,open,FLX_MEAL_10
+2025-10-08,Club 86 Bagels,Jay,12.00,open,FLX_MEAL_10
+2025-10-08,Club 86 Bagels,Sherry,12.00,open,FLX_MEAL_10
+2025-10-08,Club 86 Bagels,Mike,12.00,open,FLX_MEAL_10
+2025-10-08,Ports Cafe,Jay,20.00,open,FLX_MEAL_11
+2025-10-08,Ports Cafe,Carolyn,20.00,open,FLX_MEAL_11
+2025-10-08,Ports Cafe,Sherry,20.00,open,FLX_MEAL_11
+2025-10-08,Ports Cafe,Mike,20.00,open,FLX_MEAL_11
+2025-10-08,Moosewood Restaurant,Sherry,50.00,open,FLX_MEAL_12
+2025-10-08,Moosewood Restaurant,Mike,50.00,open,FLX_MEAL_12
+2025-10-08,Moosewood Restaurant,JP,50.00,open,FLX_MEAL_12
+2025-10-08,Moosewood Restaurant,Pam,50.00,open,FLX_MEAL_12
+2025-10-08,Moosewood Restaurant,Jay,50.00,open,FLX_MEAL_12
+2025-10-08,Moosewood Restaurant,Carolyn,50.00,open,FLX_MEAL_12
+2025-10-08,Corning Museum of Glass,Mike,20.00,open,FLX_ACT_04
+2025-10-08,Corning Museum of Glass,JP,20.00,open,FLX_ACT_04
+2025-10-08,Corning Museum of Glass,Pam,20.00,open,FLX_ACT_04
+2025-10-08,Corning Museum of Glass,Jay,20.00,open,FLX_ACT_04
+2025-10-08,Corning Museum of Glass,Carolyn,20.00,open,FLX_ACT_04
+2025-10-08,Corning Museum of Glass,Sherry,20.00,open,FLX_ACT_04
+
+2025-10-09,House Rental - Watkins Glen,Carolyn,83.35,open,FLX_HOUSE_05
+2025-10-09,House Rental - Watkins Glen,Jay,83.33,open,FLX_HOUSE_05
+2025-10-09,House Rental - Watkins Glen,Sherry,83.33,open,FLX_HOUSE_05
+2025-10-09,House Rental - Watkins Glen,Mike,83.33,open,FLX_HOUSE_05
+2025-10-09,House Rental - Watkins Glen,JP,83.33,open,FLX_HOUSE_05
+2025-10-09,House Rental - Watkins Glen,Pam,83.33,open,FLX_HOUSE_05
+2025-10-09,Trails End,JP,14.00,open,FLX_MEAL_13
+2025-10-09,Trails End,Pam,14.00,open,FLX_MEAL_13
+2025-10-09,Trails End,Jay,14.00,open,FLX_MEAL_13
+2025-10-09,Trails End,Carolyn,14.00,open,FLX_MEAL_13
+2025-10-09,Trails End,Sherry,14.00,open,FLX_MEAL_13
+2025-10-09,Trails End,Mike,14.00,open,FLX_MEAL_13
+2025-10-09,Glenwood Pines,Pam,20.00,open,FLX_MEAL_14
+2025-10-09,Glenwood Pines,JP,20.00,open,FLX_MEAL_14
+2025-10-09,Glenwood Pines,Jay,20.00,open,FLX_MEAL_14
+2025-10-09,Glenwood Pines,Carolyn,20.00,open,FLX_MEAL_14
+2025-10-09,Glenwood Pines,Sherry,20.00,open,FLX_MEAL_14
+2025-10-09,Glenwood Pines,Mike,20.00,open,FLX_MEAL_14
+2025-10-09,Gola Osteria,Jay,65.00,open,FLX_MEAL_15
+2025-10-09,Gola Osteria,Carolyn,65.00,open,FLX_MEAL_15
+2025-10-09,Gola Osteria,Sherry,65.00,open,FLX_MEAL_15
+2025-10-09,Gola Osteria,Mike,65.00,open,FLX_MEAL_15
+2025-10-09,Gola Osteria,JP,65.00,open,FLX_MEAL_15
+2025-10-09,Gola Osteria,Pam,65.00,open,FLX_MEAL_15
+2025-10-09,Robert Treman State Park,JP,10.00,open,FLX_ACT_05
+2025-10-09,Robert Treman State Park,Pam,10.00,open,FLX_ACT_05
+2025-10-09,Robert Treman State Park,Jay,10.00,open,FLX_ACT_05
+2025-10-09,Robert Treman State Park,Carolyn,10.00,open,FLX_ACT_05
+2025-10-09,Robert Treman State Park,Sherry,10.00,open,FLX_ACT_05
+2025-10-09,Robert Treman State Park,Mike,10.00,open,FLX_ACT_05
+
+2025-10-10,House Rental - Watkins Glen,Pam,83.35,open,FLX_HOUSE_06
+2025-10-10,House Rental - Watkins Glen,JP,83.33,open,FLX_HOUSE_06
+2025-10-10,House Rental - Watkins Glen,Jay,83.33,open,FLX_HOUSE_06
+2025-10-10,House Rental - Watkins Glen,Carolyn,83.33,open,FLX_HOUSE_06
+2025-10-10,House Rental - Watkins Glen,Sherry,83.33,open,FLX_HOUSE_06
+2025-10-10,House Rental - Watkins Glen,Mike,83.33,open,FLX_HOUSE_06
+2025-10-10,Waterstreet Cafe,Pam,15.00,open,FLX_MEAL_16
+2025-10-10,Waterstreet Cafe,JP,15.00,open,FLX_MEAL_16
+2025-10-10,Waterstreet Cafe,Jay,15.00,open,FLX_MEAL_16
+2025-10-10,Waterstreet Cafe,Carolyn,15.00,open,FLX_MEAL_16
+2025-10-10,Waterstreet Cafe,Sherry,15.00,open,FLX_MEAL_16
+2025-10-10,Waterstreet Cafe,Mike,15.00,open,FLX_MEAL_16
+2025-10-10,Jerlando's Ristorante,Mike,18.00,open,FLX_MEAL_17
+2025-10-10,Jerlando's Ristorante,Sherry,18.00,open,FLX_MEAL_17
+2025-10-10,Jerlando's Ristorante,Carolyn,18.00,open,FLX_MEAL_17
+2025-10-10,Jerlando's Ristorante,Jay,18.00,open,FLX_MEAL_17
+2025-10-10,Jerlando's Ristorante,JP,18.00,open,FLX_MEAL_17
+2025-10-10,Jerlando's Ristorante,Pam,18.00,open,FLX_MEAL_17
+2025-10-10,FLX Table,Sherry,50.00,open,FLX_MEAL_18
+2025-10-10,FLX Table,Mike,50.00,open,FLX_MEAL_18
+2025-10-10,FLX Table,JP,50.00,open,FLX_MEAL_18
+2025-10-10,FLX Table,Pam,50.00,open,FLX_MEAL_18
+2025-10-10,FLX Table,Jay,50.00,open,FLX_MEAL_18
+2025-10-10,FLX Table,Carolyn,50.00,open,FLX_MEAL_18
+2025-10-10,Finger Lakes Distillery Tour,Jay,25.00,open,FLX_ACT_06
+2025-10-10,Finger Lakes Distillery Tour,Carolyn,25.00,open,FLX_ACT_06
+2025-10-10,Finger Lakes Distillery Tour,Sherry,25.00,open,FLX_ACT_06
+2025-10-10,Finger Lakes Distillery Tour,Mike,25.00,open,FLX_ACT_06
+2025-10-10,Finger Lakes Distillery Tour,JP,25.00,open,FLX_ACT_06
+2025-10-10,Finger Lakes Distillery Tour,Pam,25.00,open,FLX_ACT_06
+
+2025-10-11,House Rental - Watkins Glen,Mike,125.00,open,FLX_HOUSE_07
+2025-10-11,House Rental - Watkins Glen,Jay,125.00,open,FLX_HOUSE_07
+2025-10-11,House Rental - Watkins Glen,Carolyn,125.00,open,FLX_HOUSE_07
+2025-10-11,House Rental - Watkins Glen,Sherry,125.00,open,FLX_HOUSE_07
+2025-10-11,Halsey's Restaurant,Pam,15.00,open,FLX_MEAL_19
+2025-10-11,Halsey's Restaurant,JP,15.00,open,FLX_MEAL_19
+2025-10-11,Halsey's Restaurant,Jay,15.00,open,FLX_MEAL_19
+2025-10-11,Halsey's Restaurant,Carolyn,15.00,open,FLX_MEAL_19
+2025-10-11,Halsey's Restaurant,Sherry,15.00,open,FLX_MEAL_19
+2025-10-11,Halsey's Restaurant,Mike,15.00,open,FLX_MEAL_19
+2025-10-11,Taverna Banfi,JP,20.00,open,FLX_MEAL_20
+2025-10-11,Taverna Banfi,Pam,20.00,open,FLX_MEAL_20
+2025-10-11,Taverna Banfi,Jay,20.00,open,FLX_MEAL_20
+2025-10-11,Taverna Banfi,Carolyn,20.00,open,FLX_MEAL_20
+2025-10-11,Taverna Banfi,Sherry,20.00,open,FLX_MEAL_20
+2025-10-11,Taverna Banfi,Mike,20.00,open,FLX_MEAL_20
+2025-10-11,Revelry Yards,Carolyn,50.00,open,FLX_MEAL_21
+2025-10-11,Revelry Yards,Jay,50.00,open,FLX_MEAL_21
+2025-10-11,Revelry Yards,Sherry,50.00,open,FLX_MEAL_21
+2025-10-11,Revelry Yards,Mike,50.00,open,FLX_MEAL_21
+2025-10-11,Dr. Konstantin Frank Winery,Mike,20.00,open,FLX_ACT_07
+2025-10-11,Dr. Konstantin Frank Winery,Jay,20.00,open,FLX_ACT_07
+2025-10-11,Dr. Konstantin Frank Winery,Carolyn,20.00,open,FLX_ACT_07
+2025-10-11,Dr. Konstantin Frank Winery,Sherry,20.00,open,FLX_ACT_07
